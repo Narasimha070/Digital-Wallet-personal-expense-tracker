@@ -1,0 +1,107 @@
+{
+  "transactions": [
+    {
+      "date": "2025-12-05",
+      "type": "income",
+      "category": "Salary",
+      "amount": 3000000,
+      "notes": "",
+      "id": "t-2b20fb23-44f5-433b-9e23-7c6f6fe230b6",
+      "userId": "narasimha.dln7@gmail.com"
+    },
+    {
+      "date": "2025-12-06",
+      "type": "expense",
+      "category": "Food",
+      "amount": 1000,
+      "notes": "",
+      "id": "t-e9e6b6a0-2bee-4414-87c2-816d993be2fd",
+      "userId": "narasimha.dln7@gmail.com"
+    },
+    {
+      "date": "2025-12-14",
+      "type": "expense",
+      "category": "Travel",
+      "amount": 10000,
+      "notes": "",
+      "id": "t-cc350f63-a3e2-45bf-b663-1346891fe20b",
+      "userId": "narasimha.dln7@gmail.com"
+    },
+    {
+      "date": "2025-12-06",
+      "type": "expense",
+      "category": "Entertainment",
+      "amount": 500,
+      "notes": "",
+      "id": "t-744714fa-db33-4f4b-a46f-8ac375c0091c",
+      "userId": "narasimha.dln7@gmail.com"
+    },
+    {
+      "date": "2025-12-06",
+      "type": "expense",
+      "category": "Health",
+      "amount": 1000,
+      "notes": "",
+      "id": "t-d359bbc0-1a50-49ec-8387-baa9ceb33014",
+      "userId": "narasimha.dln7@gmail.com"
+    },
+    {
+      "date": "2025-12-06",
+      "type": "expense",
+      "category": "Rent",
+      "amount": 9000,
+      "notes": "",
+      "id": "t-f42c2046-cd46-4f69-9b77-6d4849b59009",
+      "userId": "narasimha.dln7@gmail.com"
+    },
+    {
+      "date": "2025-12-06",
+      "type": "expense",
+      "category": "Education",
+      "amount": 80000,
+      "notes": "",
+      "id": "t-fcbd4ac1-1ae2-4d76-aba8-7b3eeeb3446f",
+      "userId": "narasimha.dln7@gmail.com"
+    }
+  ],
+  "budgets": [
+    {
+      "category": "Shopping",
+      "limit": 2000,
+      "userId": "narasimha.dln7@gmail.com",
+      "id": "b-b072ffcc-be53-49ef-b855-1250038bdeec"
+    },
+    {
+      "category": "Education",
+      "limit": 80000,
+      "userId": "narasimha.dln7@gmail.com",
+      "id": "b-71030e53-dd34-4928-ab79-8b2fe9105adc"
+    },
+    {
+      "category": "Rent",
+      "limit": 10000,
+      "userId": "narasimha.dln7@gmail.com",
+      "id": "b-191bb178-e9ef-4f15-a4e9-2d85bb814600"
+    }
+  ],
+  "users": [
+    {
+      "name": "ck",
+      "email": "ckm@gmail.com",
+      "password": "neelima13",
+      "id": 1
+    },
+    {
+      "name": "ck",
+      "email": "chinnikrishnamakineni@gmail.com",
+      "password": "neelima13",
+      "id": 2
+    },
+    {
+      "name": "lucky",
+      "email": "narasimha.dln7@gmail.com",
+      "password": "12345678",
+      "id": 3
+    }
+  ]
+}

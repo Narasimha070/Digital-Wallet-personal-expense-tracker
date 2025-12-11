@@ -1,0 +1,13 @@
+/* Global styles */
+#root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  min-height: 100vh;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
